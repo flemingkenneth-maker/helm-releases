@@ -9,12 +9,11 @@ no cloud and no tracking.
 
 ## Download
 
-Open **[Releases](../../releases/latest)** and download the file for your computer:
+- **Windows 10 or 11:** [download Helm-Windows-Setup.exe](https://github.com/flemingkenneth-maker/helm-releases/releases/latest/download/Helm-Windows-Setup.exe)
+- **Mac** (Apple silicon or Intel, macOS 11 or later): [download Helm-Mac.zip](https://github.com/flemingkenneth-maker/helm-releases/releases/latest/download/Helm-Mac.zip)
 
-| Computer | File |
-|---|---|
-| Mac (Apple silicon or Intel, macOS 11 or later) | `Helm-<version>-mac.zip` |
-| Windows 10 or 11 | `Helm-Setup-<version>.exe` |
+Each link downloads the newest version. On the [Releases](../../releases/latest) page, ignore the files ending
+in `.sha256`: they're checksums Helm uses to check its updates, not something to open.
 
 ## Install on a Mac
 
@@ -29,7 +28,7 @@ You only do this once. Helm opens normally after that, and updates install thems
 
 ## Install on Windows
 
-1. Run `Helm-Setup-<version>.exe`.
+1. Run the downloaded `Helm-Windows-Setup.exe`.
 2. Windows may show **"Windows protected your PC"** (Helm isn't signed yet). Click **More info → Run anyway**.
 3. Follow the installer. Helm appears in the Start menu.
 
