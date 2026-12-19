@@ -48,10 +48,19 @@ Helm checks this page once a day. When there's a new version it shows **"Helm x.
 | Helm's data | `~/Library/Application Support/Helm` | `%APPDATA%\Helm` |
 | Your documents (the Vault) | `~/Documents/Helm/Vault` | `Documents\Helm\Vault` |
 
+Helm encrypts both on your computer. Documents in the Vault folder end in `.helm`; open them from Helm.
+Save the **recovery code** Helm shows you (Settings → Encryption). You need it if you move these folders to
+another computer, or if this one loses the key.
+
 **Back up now and then:** Settings → Backup & restore saves everything to one `.helmbackup` file,
 optionally locked with a password. Keep it on another drive.
 
 To remove Helm, delete the app (Mac) or uninstall it (Windows). Your data folders stay until you delete them.
+To delete your data first: My data → Setup checklist → Delete my data → Everything in My Finances.
+
+## Privacy
+
+Helm doesn't send us your finances or documents: [privacy policy](https://williamandsimon.com/helm-privacy).
 
 ## Questions or problems
 
