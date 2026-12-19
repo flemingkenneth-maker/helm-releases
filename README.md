@@ -19,12 +19,9 @@ in `.sha256`: they're checksums Helm uses to check its updates, not something to
 
 1. Double-click the downloaded zip. It becomes **Helm**.
 2. Drag **Helm** into your **Applications** folder.
-3. Open Helm. The first time, macOS says it can't check Helm for malicious software (Helm isn't
-   registered with Apple yet). Click **Done**, not Move to Trash.
-4. Open **System Settings → Privacy & Security**, scroll down, and next to *"Helm" was blocked* click
-   **Open Anyway**. Confirm with your password or Touch ID, then click **Open**.
+3. Open Helm. If your Mac asks whether to open an app downloaded from the internet, click **Open**.
 
-You only do this once. Helm opens normally after that, and updates install themselves.
+Helm is signed with an Apple Developer ID and checked by Apple. Updates are offered inside the app.
 
 ## Install on Windows
 
