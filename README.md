@@ -17,8 +17,8 @@ in `.sha256`: they're checksums BlueSoil Home uses to check its updates, not som
 
 ## Install on a Mac
 
-1. Double-click the downloaded zip. It becomes the app, shown as **BlueSoil Home**.
-2. Drag it into your **Applications** folder.
+1. Double-click the downloaded zip. It becomes **BlueSoil Home**.
+2. Drag it into your **Applications** folder. Already have the old app, called **Helm**? Quit it and move it to the Trash first. Your data stays.
 3. Open it. If your Mac asks whether to open an app downloaded from the internet, click **Open**.
 
 BlueSoil Home is signed with an Apple Developer ID and checked by Apple. Updates are offered inside the app.
